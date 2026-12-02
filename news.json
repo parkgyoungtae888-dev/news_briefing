@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-01 20:42",
+  "collected_at": "2026-12-03 03:08",
   "keywords": [
     "드론",
     "하이닉스",
@@ -7,77 +7,77 @@
   ],
   "articles": [
     {
-      "title": "‘모두의 AI’ 15일 출시…이 대통령 “많이 쓰면 데이터 배당”",
-      "link": "https://www.khan.co.kr/article/202612012035025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-01 20:35",
+      "title": "한은 “잠재성장률 26년 만에 2.4%로 첫 반등” 지속엔 물음표",
+      "link": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-02 21:36",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "정부가 15일 전 국민이 다양한 분야에서 인공지능을 이용할 수 있는 ‘모두의 AI’ 서비스를 출시한다.",
-        "이재명 대통령은 AI를 많이 쓰면 데이터를 배당으로 돌려주어 이용자 보상과 기업 경쟁을 유도하겠다고 밝혔다.",
-        "자세한 내용은 원문 확인 필요"
+        "한국은행의 재추정 보고서에 따르면 한국 경제의 잠재성장률이 올해부터 3년간 2.4%로 소폭 반등할 것으로 분석됐다.",
+        "이번 반등은 인공지능발 반도체 호황으로 생산성이 개선된 영향에 따른 것이다.",
+        "저출생과 고령화로 2000년 이후 20년 넘게 하락하기만 했던 잠재성장률이 반등했으나 지속성에 대해서는 물음표가 제기된다."
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "서기원 최연소 국민은행장 후보 “KB 미래 준비가 세대교체 중심”",
-      "link": "https://www.khan.co.kr/article/202612012030025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-01 20:30",
+      "title": "KTX 예매도 ‘모두의 AI’로",
+      "link": "https://www.khan.co.kr/article/202612022045055/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-02 20:45",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "차기 KB국민은행장에 내정된 서기원 부행장이 세대교체의 중심으로 미래에 대한 준비를 언급했다.",
-        "서 부행장은 세대교체가 단순히 나이가 젊은 것을 의미하는 것이 아니라는 생각을 밝혔다.",
+        "SK텔레콤, 카카오, KT 컨소시엄과 한국철도공사 등이 모두의 AI 서비스에서 철도 승차권 예매가 가능하도록 업무협약을 체결했다.",
+        "과학기술정보통신부는 모두의 AI에서 기차표 예매를 할 수 있도록 이번 협약을 발표했다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "AI가 내년부터 계좌이체 해준다",
-      "link": "https://www.khan.co.kr/article/202612012030005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-01 20:30",
+      "title": "젠슨 황 청문회 출석한 날…미국에 ‘5000억달러 투자’ 발표한 엔비디아",
+      "link": "https://www.khan.co.kr/article/202612022037015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-02 20:37",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "내년부터 인공지능 비서가 이용자를 대신해 은행 앱에서 계좌이체와 금융상품 가입을 수행하는 서비스가 단계적으로 허용된다.",
-        "금융위원회는 간담회를 열고 이러한 내용을 담은 민관합동 금융권 인공지능 전환 추진방안을 발표했다.",
+        "젠슨 황 엔비디아 최고경영자가 미 의회 비공개 청문회에 출석한 날 미국에 오천억 달러 규모의 투자를 발표했다.",
+        "엔비디아는 우주 인공지능 데이터센터 시스템과 세레브라스와의 인공지능 추론 협력 등 사업 구상안 십여 건을 공개했다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "“통제권 잃는 것보다 개발 않는 게…” 또 속도조절론 꺼낸 앤트로픽·오픈AI",
-      "link": "https://www.khan.co.kr/article/202612012027005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-01 20:27",
+      "title": "미 ‘AI 데이터센터 건설’ 바람 타고…지난해 전력기기 수출 날개 달았다",
+      "link": "https://www.khan.co.kr/article/202612022037005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-02 20:37",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "앤트로픽과 오픈AI가 AI 모델 훈련 연기와 성능 상한 설정 등 구체적인 개발 제한 방안을 담은 속도조절론을 꺼내 들었다.",
-        "이번 제안은 업계 차원의 규제를 제의한 것으로, 개발 지연 최소화, 중국 견제, 후발주자 진입장벽 높이기 등 다양한 분석이 나오고 있다.",
-        "자세한 내용은 원문 확인 필요"
+        "지난해 한국의 전력기기 수출 규모가 전년 대비 2배 이상으로 증가했다.",
+        "특히 인공지능 데이터센터 건설 바람을 탄 미국 시장 진출이 두드러졌다.",
+        "일각에서는 인공지능 거품론을 경계해야 한다는 우려의 시각도 존재한다."
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "또 신기록 쓴 한국 수출…11월 1216억달러, 반도체 비중 처음으로 절반 넘어",
-      "link": "https://www.khan.co.kr/article/202612011449001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-01 14:49",
+      "title": "추락하던 잠재성장률, 2.4%로 반등···AI 반도체가 돌려세웠지만 한국 경제 체력 회복됐나",
+      "link": "https://www.khan.co.kr/article/202612021739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-02 17:39",
       "source": "경향신문 경제",
       "matched_keywords": [
-        "하이닉스"
+        "인공지능"
       ],
       "summary": [
-        "11월 수출이 1200억 달러를 넘기며 월간 기준 역대 최대치를 경신했다.",
-        "올해 누적 수출도 사상 처음 1조 달러를 넘어섰다.",
-        "반도체 비중이 전체 수출의 절반을 넘어서며 반도체 쏠림 현상이 심화됐다."
+        "한국의 잠재성장률이 올해부터 3년간 2.4%로 소폭 반등할 것이라는 한국은행 분석이 나왔다.",
+        "이는 인공지능발 반도체 호황으로 생산성이 개선된 영향 때문이다.",
+        "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     }
