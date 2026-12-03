@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-03 03:08",
+  "collected_at": "2026-12-04 07:03",
   "keywords": [
     "드론",
     "하이닉스",
@@ -7,76 +7,79 @@
   ],
   "articles": [
     {
-      "title": "한은 “잠재성장률 26년 만에 2.4%로 첫 반등” 지속엔 물음표",
-      "link": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-02 21:36",
+      "title": "AI에 쇼핑 맡기니 주문액 2.3배?···‘과소비·이해상충’ 우려 커진다",
+      "link": "https://www.khan.co.kr/article/202612040600031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-04 06:00",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "한국은행의 재추정 보고서에 따르면 한국 경제의 잠재성장률이 올해부터 3년간 2.4%로 소폭 반등할 것으로 분석됐다.",
-        "이번 반등은 인공지능발 반도체 호황으로 생산성이 개선된 영향에 따른 것이다.",
-        "저출생과 고령화로 2000년 이후 20년 넘게 하락하기만 했던 잠재성장률이 반등했으나 지속성에 대해서는 물음표가 제기된다."
-      ],
-      "summary_by": "gemini"
-    },
-    {
-      "title": "KTX 예매도 ‘모두의 AI’로",
-      "link": "https://www.khan.co.kr/article/202612022045055/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-02 20:45",
-      "source": "경향신문 경제",
-      "matched_keywords": [
-        "인공지능"
-      ],
-      "summary": [
-        "SK텔레콤, 카카오, KT 컨소시엄과 한국철도공사 등이 모두의 AI 서비스에서 철도 승차권 예매가 가능하도록 업무협약을 체결했다.",
-        "과학기술정보통신부는 모두의 AI에서 기차표 예매를 할 수 있도록 이번 협약을 발표했다.",
+        "소비자를 대신해 상품을 고르고 결제까지 하는 인공지능(AI) 에이전트가 확산하면서 소비자와 사업자 간 이해상충 문제가 떠오르고 있습니다.",
+        "상품 판매로 수익을 얻는 AI 에이전트가 불필요한 지출을 유도해 과소비를 일으킬 수 있다는 우려가 커지고 있습니다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "젠슨 황 청문회 출석한 날…미국에 ‘5000억달러 투자’ 발표한 엔비디아",
-      "link": "https://www.khan.co.kr/article/202612022037015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-02 20:37",
+      "title": "오픈AI ‘닷츠’ 문턱 낮추고 활용 폭 넓힌다",
+      "link": "https://www.khan.co.kr/article/202612032016005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-03 20:16",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "젠슨 황 엔비디아 최고경영자가 미 의회 비공개 청문회에 출석한 날 미국에 오천억 달러 규모의 투자를 발표했다.",
-        "엔비디아는 우주 인공지능 데이터센터 시스템과 세레브라스와의 인공지능 추론 협력 등 사업 구상안 십여 건을 공개했다.",
+        "오픈AI가 인공지능 비서 '닷츠'의 이용 문턱을 낮추고 올영·무신사 등 쇼핑몰과의 연동에 나섰습니다.",
+        "메타도 국내 플랫폼과의 연동을 추진하며 인공지능 비서 '뮤즈'의 연내 한국 출시를 저울질하고 있습니다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "미 ‘AI 데이터센터 건설’ 바람 타고…지난해 전력기기 수출 날개 달았다",
-      "link": "https://www.khan.co.kr/article/202612022037005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-02 20:37",
+      "title": "SK하이닉스, 미·일·대만에 ‘AI 메모리 대응’ R&D 거점 마련",
+      "link": "https://www.khan.co.kr/article/202612032013025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-03 20:13",
       "source": "경향신문 경제",
       "matched_keywords": [
+        "하이닉스",
         "인공지능"
       ],
       "summary": [
-        "지난해 한국의 전력기기 수출 규모가 전년 대비 2배 이상으로 증가했다.",
-        "특히 인공지능 데이터센터 건설 바람을 탄 미국 시장 진출이 두드러졌다.",
-        "일각에서는 인공지능 거품론을 경계해야 한다는 우려의 시각도 존재한다."
+        "SK하이닉스는 미국 현지에 빅테크 협력 전담 조직을 신설하고 미국·일본·대만 등 주요 시장에 연구·개발(R&D) 거점을 마련하기로 했습니다.",
+        "이는 주요 고객사들의 맞춤형 고대역폭메모리(HBM) 요구 등 인공지능(AI) 메모리 시장 판도 변화에 대응하기 위한 차원입니다.",
+        "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "추락하던 잠재성장률, 2.4%로 반등···AI 반도체가 돌려세웠지만 한국 경제 체력 회복됐나",
-      "link": "https://www.khan.co.kr/article/202612021739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-02 17:39",
+      "title": "SK하이닉스, ‘AI 메모리 대응 강화’ 미국·일본·대만에 거점 조직 신설",
+      "link": "https://www.khan.co.kr/article/202612031552001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-03 15:52",
       "source": "경향신문 경제",
       "matched_keywords": [
+        "하이닉스",
         "인공지능"
       ],
       "summary": [
-        "한국의 잠재성장률이 올해부터 3년간 2.4%로 소폭 반등할 것이라는 한국은행 분석이 나왔다.",
-        "이는 인공지능발 반도체 호황으로 생산성이 개선된 영향 때문이다.",
+        "SK하이닉스가 AI 메모리 시장 변화에 대응하기 위해 미국·일본·대만에 거점 조직을 신설한다.",
+        "미국 현지에는 미국 빅테크와의 협력을 전담하는 조직을 마련할 예정이다.",
+        "이번 개편은 주요 고객사들의 맞춤형 고대역폭메모리(HBM) 요구에 대응하기 위한 차원이다."
+      ],
+      "summary_by": "gemini"
+    },
+    {
+      "title": "SK 신규 임원 112명, 2023년 이후 최대…반도체·AI로 무게중심",
+      "link": "https://www.khan.co.kr/article/202612031503001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-03 15:03",
+      "source": "경향신문 경제",
+      "matched_keywords": [
+        "하이닉스",
+        "인공지능"
+      ],
+      "summary": [
+        "SK그룹이 2023년 이후 최대 규모인 112명의 신규 임원을 선발했다.",
+        "이번 인사에서 반도체와 인공지능(AI) 등 미래 성장 분야로 조직의 무게중심을 옮겼다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
