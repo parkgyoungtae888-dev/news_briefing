@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-07 13:10",
+  "collected_at": "2026-12-08 17:07",
   "keywords": [
     "드론",
     "하이닉스",
@@ -7,77 +7,76 @@
   ],
   "articles": [
     {
-      "title": "소비자원 “AI 비서가 대신 건 민원전화에 사건 정보 제공 안 한다”",
-      "link": "https://www.khan.co.kr/article/202612071006001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-07 10:06",
+      "title": "AI 비서 갈아타도 업무는 그대로…에이전트 동맹으로 지배력 높인다",
+      "link": "https://www.khan.co.kr/article/202612081645011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-08 16:45",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "AI 비서의 업무 범위와 책임을 둘러싼 논란이 이어지는 가운데 한국소비자원이 'AI 비서 민원전화 대응 가이드라인'을 마련했습니다.",
-        "가이드라인은 AI 비서가 피해구제 사건 당사자의 위임을 받았다고 주장하더라도 사건 진행 상황을 알려주거나 합의 조건을 협의하지 않는 것을 주요 내용으로 합니다.",
+        "오픈AI와 엔비디아, 마이크로소프트 등이 인공지능(AI) 에이전트 호환을 위해 손을 잡았다.",
+        "이용자는 AI 에이전트를 바꾸더라도 기존에 구축해놓은 체제를 그대로 사용할 수 있게 된다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
-      "link": "https://www.khan.co.kr/article/202612070901001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-07 09:01",
+      "title": "테슬라·스페이스X 합병 협상 결렬…일론 머스크 ‘AI 제국’ 구상도 제동",
+      "link": "https://www.khan.co.kr/article/202612081628001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-08 16:28",
       "source": "경향신문 경제",
       "matched_keywords": [
         "인공지능"
       ],
       "summary": [
-        "NHN클라우드의 데이터센터가 해킹 피해를 입은 사실이 확인됐다.",
-        "외부인이 비인가 접근과 악성코드를 설치한 보안 침해사고가 발생했다.",
+        "일론 머스크가 이끄는 테슬라와 스페이스X의 인수·합병 협상이 결렬되었다.",
+        "두 회사는 가치평가를 둘러싼 견해차를 좁히지 못해 합병이 무산되었다.",
+        "이번 합병 무산으로 인공지능 중심의 기업 제국 통합 구상도 제동이 걸렸다."
+      ],
+      "summary_by": "gemini"
+    },
+    {
+      "title": "나토 사무총장 “AI 발전에 기존 암호체계 위협 앞당겨질 수 있어···군사동맹 기반 암호화 뚫릴 수도”",
+      "link": "https://www.khan.co.kr/article/202612081506001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-08 15:06",
+      "source": "경향신문 경제",
+      "matched_keywords": [
+        "인공지능"
+      ],
+      "summary": [
+        "나토 사무총장이 인공지능(AI) 기술의 발전으로 기존 암호화 체계가 예상보다 일찍 위협받을 수 있다고 경고했다.",
+        "특히 이러한 위협으로 인해 군사동맹의 기반이 되는 암호화가 뚫릴 수도 있다고 언급했다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "기업 99% “업무에 AI 활용”…10곳 중 4곳 “신입 채용 축소”",
-      "link": "https://www.khan.co.kr/article/202612062030015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-06 20:30",
-      "source": "경향신문 경제",
-      "matched_keywords": [
-        "인공지능"
-      ],
-      "summary": [
-        "거의 모든 기업이 업무에 인공지능(AI)을 활용하고 있는 것으로 조사됐다.",
-        "AI를 활용하는 기업 중 10곳 중 4곳은 향후 신입 채용 규모가 줄어들 것으로 전망했다.",
-        "대기업의 대다수는 지원자 평가에 AI 사용 역량을 반영하는 것으로 나타났다."
-      ],
-      "summary_by": "gemini"
-    },
-    {
-      "title": "‘뉴욕주 낸드 공장’ 접은 SK하닉…중, 생산력·국산 장비로 ‘맹추격’",
-      "link": "https://www.khan.co.kr/article/202612062030005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-06 20:30",
+      "title": "전남광주시, 삼전닉스 출신 2명 임용…반도체 팹 건설 ‘행정 지원’ 속도 낸다",
+      "link": "https://www.khan.co.kr/article/202612072032005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+      "date": "2026-12-07 20:32",
       "source": "경향신문 경제",
       "matched_keywords": [
         "하이닉스"
       ],
       "summary": [
-        "SK하이닉스 자회사 솔리다임이 미국의 수출 통제로 인해 뉴욕주 신규 낸드 공장 건설 계획을 철회했다.",
-        "중국 낸드업체들은 생산력과 국산 장비로 빠르게 추격하며 기술 자립에 속도를 내고 있다.",
-        "단기 증설 여력이 없는 경쟁사들은 eSSD 등 고부가 역량에 집중할 전망이다."
+        "전남광주시는 삼성전자와 SK하이닉스 임원 출신 두 명을 고위직 공무원으로 임용했다.",
+        "이들은 호남권 반도체 팹 건설을 위한 인허가 및 기업 애로 해결 등의 행정 지원을 맡는다.",
+        "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     },
     {
-      "title": "미국 수출통제의 역설?…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’",
-      "link": "https://www.khan.co.kr/article/202612061647011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-      "date": "2026-12-06 16:47",
-      "source": "경향신문 경제",
+      "title": "디램·낸드 값 ‘정점’ 찍더라도…하이닉스 신용등급 전망 상향",
+      "link": "https://www.hani.co.kr/arti/economy/economy_general/1291027.html",
+      "date": null,
+      "source": "한겨레 경제",
       "matched_keywords": [
         "하이닉스"
       ],
       "summary": [
-        "SK하이닉스 자회사 솔리다임이 미국 뉴욕주 신규 낸드 공장 건설 계획을 철회했다.",
-        "미국의 대중국 수출통제가 미국 내 투자에도 제약을 주는 사이 중국 낸드 업체들은 생산능력과 점유율을 빠르게 높이고 있다.",
-        "한국 반도체 업계가 직면한 투자 환경이 갈수록 복잡해지고 있다."
+        "디램과 낸드플래시의 가격이 정점을 찍는 시점이 온다 해도 하이닉스의 신용등급 전망이 상향됐다.",
+        "자세한 내용은 원문 확인 필요"
       ],
       "summary_by": "gemini"
     }
